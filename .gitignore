@@ -1,0 +1,13 @@
+# Vim temporary files
+*.swp
+*.swo
+*.swn
+*~
+
+# Vim history
+.netrwhist
+.viminfo
+
+# Backups
+*.bak
+*.backup
